@@ -1,0 +1,27 @@
+{
+  "name": "agenda-criativa-flores",
+  "version": "1.0.0",
+  "description": "Agenda Criativa Flores - gestão offline de eventos para floriculturas.",
+  "main": "src/main.cjs",
+  "author": "Agenda Criativa Flores",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"vite --configLoader runner --host 127.0.0.1\" \"wait-on http://127.0.0.1:5173 && electron .\"",
+    "start": "electron .",
+    "build": "vite build --configLoader runner",
+    "preview": "vite preview --configLoader runner --host 127.0.0.1",
+    "seed": "node scripts/seed.cjs",
+    "check": "node --check src/main.cjs && node --check src/preload.cjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "concurrently": "^9.1.2",
+    "electron": "^35.1.5",
+    "vite": "^6.2.5",
+    "wait-on": "^8.0.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {}
+}
